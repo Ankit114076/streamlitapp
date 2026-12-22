@@ -1,11 +1,9 @@
-import os
-from dotenv import load_dotenv
 import streamlit as st
 from langchain_openai import ChatOpenAI
 from langchain_core.globals import set_debug
 
 set_debug(True)
-load_dotenv()
+
 st.title("Ask Anything")
 with st.sidebar:
     st.title("Enter your API Key")
